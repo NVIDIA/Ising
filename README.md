@@ -32,9 +32,9 @@ The Ising model family is available on Hugging Face:
 | [**Ising-Calibration-1.5-31B-BF16**](https://huggingface.co/nvidia/Ising-Calibration-1.5-31B-BF16) | 31B vision-language model for quantum calibration plot understanding (BF16) |
 | [**Ising-Calibration-1.5-31B-NVFP4**](https://huggingface.co/nvidia/Ising-Calibration-1.5-31B-NVFP4) | Optimized NVFP4 variant of Ising-Calibration-1.5 |
 | [**Ising-Calibration-1-35B-A3B**](https://huggingface.co/nvidia/Ising-Calibration-1-35B-A3B) | Vision-language model for quantum device calibration |
-| [**Ising-Decoder-ColorCode-Experimental-Ultra**](https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra) | Experimental high-accuracy AI predecoder for color code quantum error correction (25.4M params) |
+| [**Ising-Decoder-ColorCode-Experimental-Ultra**](https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra) | AI predecoder for color code quantum error correction (25.4M params) |
 | [**Ising-Decoder-ColorCode-1-Fast**](https://huggingface.co/nvidia/Ising-Decoder-ColorCode-1-Fast) | AI predecoder for color code quantum error correction (2.94M params) |
-| [**Ising-Decoder-SurfaceCode-Experimental-Ultra**](https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra) | Experimental high-accuracy AI predecoder for surface code quantum error correction (25.4M params) |
+| [**Ising-Decoder-SurfaceCode-Experimental-Ultra**](https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra) | AI predecoder for surface code quantum error correction (25.4M params) |
 | [**Ising-Decoder-SurfaceCode-1-Accurate**](https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-1-Accurate) | AI predecoder for surface code quantum error correction (1.79M params) | 
 | [**Ising-Decoder-SurfaceCode-1-Fast**](https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-1-Fast) | AI predecoder for surface code quantum error correction (0.91M params) |
 
